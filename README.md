@@ -13,14 +13,20 @@ government processes in India.
 
 ### Open source
 
-I fix issues in other people's projects. Current pull requests:
+I fix issues in other people's projects.
+
+**Merged**
 
 - [whisperkey #20](https://github.com/ozkanerbatuhan/whisperkey/pull/20),
   [#22](https://github.com/ozkanerbatuhan/whisperkey/pull/22),
   [#23](https://github.com/ozkanerbatuhan/whisperkey/pull/23): markdown cleanup for
   read-aloud (images, inline HTML, task lists and footnotes)
-- [system-design-lab #29](https://github.com/manishtiwari2/system-design-lab/pull/29):
-  clearer CLI error for an empty argument
+
+**In review**
+
+- [system-design-lab #29](https://github.com/manishtiwari2/system-design-lab/pull/29),
+  [#30](https://github.com/manishtiwari2/system-design-lab/pull/30): clearer CLI errors
+  for empty arguments
 
 ### Tech I use
 
