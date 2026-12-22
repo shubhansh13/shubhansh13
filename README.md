@@ -21,9 +21,23 @@ I fix issues in other people's projects.
   [#22](https://github.com/ozkanerbatuhan/whisperkey/pull/22),
   [#23](https://github.com/ozkanerbatuhan/whisperkey/pull/23): markdown cleanup for
   read-aloud (images, inline HTML, task lists and footnotes)
+- [whisperkey #153](https://github.com/ozkanerbatuhan/whisperkey/pull/153): range checks for
+  config values that crashed the app (zero or negative timeouts and sample rate)
+- [autoxgb #413](https://github.com/esploro-group/autoxgb/pull/413): `ModelEvaluator` rejects an
+  unknown task name instead of silently scoring it as regression
+- [bondfoundry #173](https://github.com/esploro-group/bondfoundry/pull/173): curve interpolation
+  rejects a zero, negative or NaN tenor instead of returning a discount factor above 1
+- [logfitness #8](https://github.com/basedonevidence/logfitness/pull/8): Dutch singular for one
+  workout and one set
 
 **In review**
 
+- [logfitness #10](https://github.com/basedonevidence/logfitness/pull/10): the follow-up to #8
+  the maintainer asked for
+- [osint-framework #36](https://github.com/nimeshupadhyay12/osint-framework/pull/36): `--json`
+  output for `audit-verify`
+- [local-deep-research #11534](https://github.com/LearningCircuit/local-deep-research/pull/11534):
+  deterministic order in a flaky test fixture
 - [system-design-lab #29](https://github.com/manishtiwari2/system-design-lab/pull/29),
   [#30](https://github.com/manishtiwari2/system-design-lab/pull/30): clearer CLI errors
   for empty arguments
