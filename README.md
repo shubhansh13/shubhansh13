@@ -11,6 +11,12 @@ government processes in India.
 - **Web apps**: JavaScript, React and TypeScript for full-stack projects.
 - **Problem solving**: competitive programming practice in C++.
 
+### Projects
+
+- **[Weather App](https://github.com/shubhansh13/weather-app)** ([live demo](https://shubhansh13.github.io/weather-app/)):
+  current weather and a 5-day forecast for any city, with "use my location" and dark mode.
+  Plain HTML, CSS and JavaScript on the Open-Meteo API, so it needs no API key.
+
 ### Open source
 
 I fix issues in other people's projects.
